@@ -2,7 +2,7 @@ For this tutorial, you will need :
 * Knowledge in CSS
 * A brain
 
-First, I recommend using this [basic template](https://github.com/FIfairly basic; it changes the background and the entireREXDF/SSBUFightPlanner/blob/main/img/custom.css)
+First, I recommend using this [basic template](https://github.com/FIREXDF/SSBUFightPlanner/blob/main/img/custom.css) fairly basic it changes the background and the entire Ui
 
 After, you will just need to put the CSS in FightPlanner
 
